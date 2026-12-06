@@ -28,7 +28,7 @@ A lightweight Python CLI tool powered by `yt-dlp` that lets you search YouTube v
 #### Option 1: Run from Python Source
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/yt-search-downloader.git
+   git clone https://github.com/<Alpsid>/youtube downloader.git
    cd yt-search-downloader
    ```
 2. Install dependencies:
@@ -84,7 +84,7 @@ Downloaded files will be saved to: `~/Desktop/indirilenler`
 #### Yöntem 1: Python Kaynak Kodundan Çalıştırma
 1. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adin>/yt-search-downloader.git
+   git clone https://github.com/<Alpsid>/youtube downloader.git
    cd yt-search-downloader
    ```
 2. Gerekli kütüphaneyi yükleyin:
