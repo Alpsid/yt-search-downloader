@@ -16,33 +16,30 @@ A lightweight Python CLI tool powered by `yt-dlp` that lets you search YouTube v
 - **Format Choice:** Save as high-quality **MP4** (`bestvideo+bestaudio`) or extract **192 kbps MP3** audio.
 - **Playlist Support:** Automatically downloads all videos inside a selected playlist.
 - **Auto-Save Folder:** Automatically creates and saves files to `Desktop/indirilenler`.
-- **Executable Option:** Includes a standalone Windows executable (`Youtube Downloader.exe`) for running without Python installed.
 
 ### 📋 Requirements
-- **Python 3.10+** (if running from source)
+- **Python 3.10+**
 - **`yt-dlp`**
 - **FFmpeg** (required for merging video/audio into `.mp4` and converting audio to `.mp3`)
 
 ### 🚀 Installation & Usage
 
-#### Option 1: Run from Python Source
-1. Clone the repository:
+> ⚠️ **Important Note:** If `Youtube Downloader.exe` is present in the folder, **do not open it directly**—it is the `yt-dlp` binary itself and will not launch the application. You only need to download and run the main `.py` file (`youtube downloader.py`).
+
+1. Download the main Python file (`youtube downloader.py`) directly from this repository, or clone the repo:
    ```bash
-   git clone https://github.com/<Alpsid>/youtube downloader.git
+   git clone https://github.com/Alpsid/yt-search-downloader.git
    cd yt-search-downloader
    ```
-2. Install dependencies:
+2. Install `yt-dlp`:
    ```bash
    pip install yt-dlp
    ```
-3. Ensure **FFmpeg** is installed and available in your system `PATH`.
-4. Run the script:
+3. Make sure **FFmpeg** is installed and added to your system `PATH`.
+4. Run the `.py` file:
    ```bash
    python "youtube downloader.py"
    ```
-
-#### Option 2: Run the Windows Executable
-- Download and run `Youtube Downloader.exe` directly (make sure FFmpeg is available in your `PATH` for MP4 merging and MP3 extraction).
 
 ### 💻 Example Workflow
 ```text
@@ -72,33 +69,30 @@ Downloaded files will be saved to: `~/Desktop/indirilenler`
 - **Format Seçeneği:** En yüksek kalitede **MP4** video veya **192 kbps MP3** ses dosyası olarak kaydeder.
 - **Oynatma Listesi Desteği:** Liste seçildiğinde listedeki tüm videoları otomatik olarak indirir.
 - **Otomatik Kayıt Klasörü:** Dosyaları otomatik olarak `Masaüstü/indirilenler` klasörüne kaydeder.
-- **EXE Desteği:** Python kurulu olmayan Windows bilgisayarlarda doğrudan çalıştırılabilen `Youtube Downloader.exe` dosyasına uyumludur.
 
 ### 📋 Gereksinimler
-- **Python 3.10+** (kaynak koddan çalıştırmak için)
+- **Python 3.10+**
 - **`yt-dlp`**
 - **FFmpeg** (`.mp4` birleştirme ve `.mp3` dönüştürme işlemleri için gereklidir)
 
 ### 🚀 Kurulum ve Kullanım
 
-#### Yöntem 1: Python Kaynak Kodundan Çalıştırma
-1. Repoyu klonlayın:
+> ⚠️ **Önemli Not:** Klasörde yer alan `Youtube Downloader.exe` dosyası aslında `yt-dlp` aracının kendisidir ve doğrudan açıldığında program çalışmaz. Kullanmak için **yalnızca ana `.py` dosyasını (`youtube downloader.py`)** indirip çalıştırmanız yeterlidir.
+
+1. Repodan yalnızca ana Python dosyasını (`youtube downloader.py`) indirin veya repoyu klonlayın:
    ```bash
-   git clone https://github.com/<Alpsid>/youtube downloader.git
+   git clone https://github.com/Alpsid/yt-search-downloader.git
    cd yt-search-downloader
    ```
-2. Gerekli kütüphaneyi yükleyin:
+2. `yt-dlp` kütüphanesini yükleyin:
    ```bash
    pip install yt-dlp
    ```
 3. **FFmpeg**'in sisteminizde kurulu ve `PATH` değişkenine ekli olduğundan emin olun.
-4. Uygulamayı başlatın:
+4. `.py` uzantılı dosyayı çalıştırın:
    ```bash
    python "youtube downloader.py"
    ```
-
-#### Yöntem 2: Windows Uygulaması (.exe) ile Çalıştırma
-- `Youtube Downloader.exe` dosyasını doğrudan çalıştırabilirsiniz (MP4 birleştirme ve MP3 dönüştürme için sisteminizde FFmpeg bulunmalıdır).
 
 ### 💻 Örnek Kullanım
 ```text
